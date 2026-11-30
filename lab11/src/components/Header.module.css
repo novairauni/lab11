@@ -1,0 +1,8 @@
+.header { background: linear-gradient(120deg, #142642, #24466e); color: #fff; padding: 34px 24px; }
+.inner { max-width: 1120px; margin: 0 auto; display: flex; align-items: center; gap: 20px; }
+.brandMark { width: 58px; height: 58px; flex: 0 0 58px; display: grid; place-items: center; border: 1px solid #8eb7e8; border-radius: 16px; color: #b9dcff; font-weight: 800; font-size: 20px; }
+.eyebrow { margin: 0 0 5px; color: #b9d5f5; font-size: 11px; font-weight: 800; letter-spacing: 1.8px; }
+.title { margin: 0; font-size: clamp(27px, 4vw, 38px); line-height: 1.15; letter-spacing: -.8px; }
+.subtitle { margin: 8px 0 0; color: #d4e1f0; font-size: 14px; }
+.pill { margin-left: auto; white-space: nowrap; padding: 8px 13px; border: 1px solid #6685a9; border-radius: 999px; color: #e5effb; font-size: 12px; }
+@media (max-width: 600px) { .header { padding: 25px 18px; } .inner { align-items: flex-start; gap: 13px; } .brandMark { width: 44px; height: 44px; flex-basis: 44px; border-radius: 12px; font-size: 16px; } .title { font-size: 25px; } .subtitle { max-width: 260px; font-size: 12px; } .pill { display: none; } }
