@@ -5,12 +5,7 @@
 **Stack:** JavaScript, React, JSX, Vite, CSS Modules  
 **Purpose:** Demonstrate React fundamentals, functional components, props, JSX expressions, scoped styling and responsive layout. No state or API calls are used, as required.
 
-## Before submission
 
-1. Open `src/components/AboutMe.jsx` and replace `Your Name` with your own name.
-2. Confirm the department and semester values are correct for you.
-3. Run the application and capture the genuine screenshots listed in `screenshots/SCREENSHOT-CHECKLIST.md`.
-4. Install the React Developer Tools browser extension and capture its Components tab.
 
 ## Requirements implemented
 
@@ -98,3 +93,39 @@ git push
 ```
 
 Do not add `node_modules/` or `dist/`. They are ignored by `.gitignore`.
+
+### Task 3: Functional Components
+
+**Objective:** To divide the React application into reusable functional components.
+
+**Implementation:**
+
+The application was divided into five functional components:
+
+1. **Header:** Displays the page title and subtitle.
+2. **Footer:** Displays copyright information and the current year.
+3. **ProfileCard:** Displays the information of an individual developer.
+4. **SkillList:** Displays the skills of a developer.
+5. **ProfileList:** Renders multiple ProfileCard components.
+
+Each component was created in a separate JSX file inside `src/components/`. Every component uses a capitalized function name and a default export.
+
+The `App` component combines the required components using a React Fragment. No component is defined inside another component.
+
+**Component Tree:**
+
+```text
+App
+└── Fragment
+    ├── Header
+    ├── ProfileList
+    │   ├── ProfileCard
+    │   │   └── SkillList
+    │   ├── ProfileCard
+    │   │   └── SkillList
+    │   └── ProfileCard
+    │       └── SkillList
+    └── Footer
+```
+
+**Result:** The application successfully displays the developer profiles using separate reusable functional components. The component hierarchy was also inspected using React Developer Tools.
